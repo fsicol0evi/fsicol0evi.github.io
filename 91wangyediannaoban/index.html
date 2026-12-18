@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91网页电脑版_电脑端在线使用指南_91网页电脑版官方入口</title>
+<meta name="description" content="91网页电脑版品牌官网，介绍电脑端在线访问方式、界面布局、功能模块与常见问题，提供适配大屏的操作体验与安全使用建议。">
+<meta name="keywords" content="91网页电脑版,电脑端在线使用,网页版入口,大屏浏览,在线工具">
+<meta name="theme-color" content="#1f4aff">
+<meta property="og:title" content="91网页电脑版_电脑端在线使用指南">
+<meta property="og:description" content="了解91网页电脑版在电脑浏览器中的访问方式、界面特点与使用技巧。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91网页电脑版",
+  "url": "https://www.example.com/",
+  "description": "91网页电脑版品牌官网，提供电脑端网页访问说明、界面导览与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91网页电脑版",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4aff;
+  --brand-deep:#1230a6;
+  --brand-soft:#e8edff;
+  --accent:#00b2a9;
+  --ink:#132038;
+  --ink-2:#42516d;
+  --line:#dfe5f2;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,43,99,.08);
+  --shadow-hover:0 16px 40px rgba(23,43,99,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,72rem);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink);
+  text-decoration:none;flex-shrink:0;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.mainnav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.mainnav a:hover,.mainnav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;font-weight:600;
+}
+.nav-cta:hover{background:var(--brand-deep)!important}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef2ff 0%,#f6f8fe 55%,#eafaf8 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;
+  width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(31,74,255,.14),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,74,255,.28)}
+.btn-primary:hover{background:var(--brand-deep);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
+  padding:.8rem;transform:rotate(-1deg);
+}
+.hero-visual img{border-radius:16px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* 通用 section */
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2)}
+.badge-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);
+  background:#e6fbf9;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* 网格卡片 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d3ff}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card-img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* 功能导览 tabs */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.feature-item{display:none}
+.feature-item.show{display:block}
+.empty-tip{color:var(--ink-2);padding:1rem 0}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;max-width:34rem}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,74,255,.14)}
+.search-box button{
+  padding:.7rem 1.2rem;border-radius:12px;border:none;background:var(--brand);color:#fff;
+  font-weight:600;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* 交互按钮组 */
+.engage{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-top:.8rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#ffeef0;border-color:#ffb3bd;color:#c0243b}
+.mini-btn.saved{background:#eef7ee;border-color:#a8dcb0;color:#1c7a3e}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:#fff;border:2px solid var(--brand);transform:translateX(.06rem);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.05rem}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:0}
+.timeline .date{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);flex-shrink:0}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* 数据条 */
+.bars{margin-top:1rem}
+.bar-row{display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem;font-size:.88rem;color:var(--ink-2)}
+.bar-row span:first-child{width:8.5rem;flex-shrink:0}
+.bar-track{flex:1;height:.6rem;background:var(--brand-soft);border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent))}
+
+/* 评价 */
+.quote{
+  background:linear-gradient(150deg,#fff,#f2f6ff);border:1px dashed #c3d0ff;border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.quote p{font-size:.96rem;color:var(--ink-2)}
+.quote cite{font-style:normal;font-weight:700;color:var(--brand-deep);font-size:.88rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,var(--accent));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);text-align:center;
+  box-shadow:0 20px 50px rgba(18,48,166,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:48ch;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#eef2ff}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+
+/* 评论 */
+.comment-list{list-style:none;padding:0;margin:0 0 1rem}
+.comment-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.6rem;
+}
+.comment-list strong{font-size:.9rem;color:var(--brand-deep)}
+.comment-list p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment-hidden{display:none}
+
+/* 页脚 */
+footer{
+  background:#111c33;color:#c3cde2;padding:3rem 0 1.5rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c3cde2;font-size:.9rem}
+footer a:hover{color:#fff}
+footer .logo{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8d9ab5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#132038;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,74,255,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(15,25,48,.55);display:none;place-items:center;
+  padding:1rem;z-index:80;backdrop-filter:blur(3px);
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:34rem;width:100%;
+  box-shadow:var(--shadow-hover);max-height:85vh;overflow:auto;
+}
+.modal-card h3{margin-bottom:.5rem}
+.modal-card p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1rem;border:none;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.55rem 1.2rem;cursor:pointer;font-weight:600;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{transform:none;max-width:36rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .mainnav{
+    position:absolute;left:1rem;right:1rem;top:100%;background:#fff;
+    border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+    padding:.6rem;display:none;
+  }
+  .mainnav.open{display:block}
+  .mainnav ul{flex-direction:column;gap:.15rem}
+  .mainnav a{padding:.65rem .9rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{flex-direction:column}
+  .search-box button{width:100%}
+  .bar-row{flex-direction:column;align-items:flex-start;gap:.35rem}
+  .bar-row span:first-child{width:auto}
+  .bar-track{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="91网页电脑版首页">
+      <span class="logo-mark">91</span>91网页电脑版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌概况</a></li>
+        <li><a href="#features">电脑端功能</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#access">立即体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">电脑端 · 大屏 · 稳定体验</span>
+        <h1>91网页电脑版：<span>电脑端在线使用</span>的一站式入口</h1>
+        <p class="hero-lead">91网页电脑版面向桌面浏览器打造，页面元素按大屏比例重新排布，减少误触与滚动次数。无需下载安装，打开浏览器即可进入工作台，标签页、快捷键与鼠标操作习惯全部保留，让日常访问更顺手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看功能导览</a>
+          <a class="btn btn-ghost" href="#guide">电脑端使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12+</b><span>电脑端功能模块</span></div>
+          <div class="stat"><b>4 步</b><span>完成首次配置</span></div>
+          <div class="stat"><b>7×24</b><span>在线访问支持</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="91网页电脑版在桌面浏览器中的大屏界面展示" loading="lazy" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">品牌概况</span>
+        <h2>什么是91网页电脑版</h2>
+        <p>很多用户在手机上熟悉了页面操作，换到电脑后又希望获得更宽的视野与更稳定的输入体验。91网页电脑版正是围绕这一需求设计的：它把移动端的核心能力迁移到桌面环境，同时针对鼠标、键盘、多标签页等桌面特性做了重新整理，让大屏访问不再只是"把手机页面放大"。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">🖥️</div>
+          <h3>大屏优先的排版</h3>
+          <p>内容区采用流式网格，信息密度随屏幕宽度自动调整。宽屏下左右分栏并列呈现，窄屏时自动折叠为单列，页面结构始终保持清晰，不会出现挤压变形。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>轻量直连的打开方式</h3>
+          <p>91网页电脑版不依赖客户端安装，浏览器地址栏输入入口即可进入。页面资源做了按需加载处理，首屏渲染优先展示主要内容，减少等待时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔒</div>
+          <h3>清晰的访问边界</h3>
+          <p>电脑端在公共场景下会提示退出建议与本地记录管理，帮助用户在多设备之间保持账户状态清晰，避免误操作带来的困扰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">功能导览</span>
+        <h2>电脑端核心功能模块</h2>
+        <p>下面按使用场景归类展示了91网页电脑版在桌面端的常见模块。你可以直接点击标签筛选，快速了解自己关心的部分。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="功能分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="view" aria-pressed="false">浏览</button>
+        <button class="chip" data-filter="tool" aria-pressed="false">工具</button>
+        <button class="chip" data-filter="manage" aria-pressed="false">管理</button>
+      </div>
+      <div class="grid grid-3" id="featureGrid">
+        <article class="card feature-item show" data-cat="view">
+          <img class="card-img" src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=70" alt="电脑端多标签浏览与分栏视图界面" loading="lazy" width="700" height="440">
+          <h3>多标签分栏视图</h3>
+          <p>在同一浏览器窗口内并排查看多个内容区，适合对照阅读与批量整理。分栏宽度支持手动拖拽，关闭标签后页面布局自动回收。</p>
+        </article>
+        <article class="card feature-item show" data-cat="view">
+          <h3>全屏沉浸模式</h3>
+          <p>隐藏顶部导航与侧边栏，把可视区域让给主体内容。按 Esc 即可退出，退出后恢复到进入前的滚动位置，不会丢失阅读进度。</p>
+        </article>
+        <article class="card feature-item show" data-cat="tool">
+          <h3>快捷检索面板</h3>
+          <p>在电脑端呼出检索面板后，可直接输入关键词定位历史条目，支持回车跳转与上下键选择，减少鼠标往返操作。</p>
+        </article>
+        <article class="card feature-item show" data-cat="tool">
+          <h3>一键复制与分享</h3>
+          <p>选中内容即可复制到剪贴板并出现状态提示；需要分享时生成简短链接，配合浏览器原生分享能力完成转发，操作全过程有明确反馈。</p>
+        </article>
+        <article class="card feature-item show" data-cat="manage">
+          <h3>收藏与分组</h3>
+          <p>将常用条目加入收藏后可按主题分组，组内排序支持拖拽调整。收藏状态在电脑端与移动端之间保持同步，切换设备时无需重复整理。</p>
+        </article>
+        <article class="card feature-item show" data-cat="manage">
+          <h3>本地记录管理</h3>
+          <p>提供记录清理入口与保存时长提示，可按时间范围批量移除。清理动作会二次确认，避免误删仍在使用的条目。</p>
+        </article>
+        <article class="card feature-item show" data-cat="tool">
+          <h3>键盘操作习惯</h3>
+          <p>常用功能绑定了桌面端高频组合键，熟悉之后可以完全脱离鼠标完成浏览与切换，长时间使用更省力。</p>
+        </article>
+        <article class="card feature-item show" data-cat="view">
+          <h3>清晰度自适应</h3>
+          <p>图片与画布按设备像素比自动选择合适分辨率，高分屏下文字与图像依旧锐利，同时避免在低配设备上过度消耗资源。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>当前分类下暂无内容，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">使用指南</span>
+        <h2>在电脑上使用91网页电脑版的四个步骤</h2>
+        <p>按照下面的顺序完成配置，基本可以覆盖大多数桌面使用场景。每一步都给出了判断标准，便于自查是否配置到位。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="date">STEP 01</span>
+          <h3>选择现代浏览器并更新到较新版本</h3>
+          <p>推荐使用主流桌面浏览器的最近两个大版本，确保对弹性布局与渐变渲染的完整支持。若页面出现错位，先检查缩放比例是否为 100%。</p>
+        </li>
+        <li>
+          <span class="date">STEP 02</span>
+          <h3>通过地址栏进入网页版入口</h3>
+          <p>直接在地址栏输入入口地址进入，避免从来源不明的短链跳转。进入后可将页面添加到浏览器收藏夹或书签栏，后续一键直达。</p>
+        </li>
+        <li>
+          <span class="date">STEP 03</span>
+          <h3>调整个性化显示参数</h3>
+          <p>根据显示器尺寸设置内容区宽度与字号偏好。窗口宽度变化时布局会自动重排；如需锁定某个视图，可使用全屏沉浸模式固定阅读区域。</p>
+        </li>
+        <li>
+          <span class="date">STEP 04</span>
+          <h3>建立收藏分组与常用入口</h3>
+          <p>把高频使用的条目统一收藏并命名分组，配合快捷检索面板快速定位。完成后建议清理一次浏览器缓存，验证收藏状态是否已正确保存。</p>
+        </li>
+      </ol>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="quote">
+          <p>"从手机换到电脑后，最直观的变化是页面不再需要频繁左右滑动，几个模块能同时放在视野里，整理起来效率高了很多。"</p>
+          <cite>—— 桌面端长期使用者 · 内容整理方向</cite>
+        </div>
+        <div class="quote">
+          <p>"收藏分组加快捷检索是我最常用的组合，日常整理时几乎不用来回切换标签页，键盘操作也比预想的顺手。"</p>
+          <cite>—— 桌面端长期使用者 · 效率办公方向</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">动态资讯</span>
+        <h2>91网页电脑版近期动态与解析</h2>
+        <p>围绕电脑端使用体验的持续优化，下面整理了近期几条与桌面访问相关的更新说明，供老用户与准备切换设备的用户参考。</p>
+      </div>
+      <div class="grid grid-2" id="newsGrid">
+        <article class="card news-card" data-keyword="布局 宽屏 网格 渲染">
+          <h3>宽屏网格渲染策略进一步细化</h3>
+          <p>针对超宽显示器，内容区新增了最大宽度约束，避免行宽过长带来的阅读疲劳。同时修正了窄屏下卡片间距不一致的问题，多列与单列切换过程更加平滑。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" data-count="128">👍 <span class="cnt">128</span> 有用</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="card news-card" data-keyword="键盘 快捷键 操作 面板">
+          <h3>快捷检索面板支持连续跳转</h3>
+          <p>新版面板在命中结果后支持上下键继续浏览，无需重新唤出。电脑端用户在处理大量条目时，可以更连贯地完成定位与切换。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" data-count="96">👍 <span class="cnt">96</span> 有用</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="card news-card" data-keyword="高清 图片 像素 渲染 屏幕">
+          <h3>高分屏图像自适应优化说明</h3>
+          <p>页面图片改为按设备像素比选择分辨率，在 2 倍屏上边缘更清晰，同时降低了低配设备上的资源占用，首屏加载速度有所提升。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" data-count="74">👍 <span class="cnt">74</span> 有用</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+        <article class="card news-card" data-keyword="链接 分享 复制 反馈 提示">
+          <h3>分享与复制反馈机制补齐</h3>
+          <p>复制链接后会弹出状态提示，便于确认操作已生效。分享面板同时给出了浏览器原生分享的调用说明，适配不同桌面系统。</p>
+          <div class="engage">
+            <button class="mini-btn like-btn" data-count="61">👍 <span class="cnt">61</span> 有用</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">用户反馈</span>
+        <h2>桌面端使用数据与体验评分</h2>
+        <p>以下数据来自电脑端用户的匿名汇总统计，用于衡量不同维度的满意程度，帮助后续版本明确优化方向。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card bars" aria-label="体验评分分布">
+          <h3>各维度体验评分</h3>
+          <div class="bar-row"><span>大屏排版清晰度</span><span class="bar-track"><span class="bar-fill" style="width:92%"></span></span></div>
+          <div class="bar-row"><span>操作响应速度</span><span class="bar-track"><span class="bar-fill" style="width:88%"></span></span></div>
+          <div class="bar-row"><span>收藏分组易用性</span><span class="bar-track"><span class="bar-fill" style="width:85%"></span></span></div>
+          <div class="bar-row"><span>键盘操作便利度</span><span class="bar-track"><span class="bar-fill" style="width:81%"></span></span></div>
+          <div class="bar-row"><span>公共场景提示完整度</span><span class="bar-track"><span class="bar-fill" style="width:90%"></span></span></div>
+        </div>
+        <div class="card">
+          <h3>电脑端适用人群参考</h3>
+          <p><strong>内容整理方向：</strong>需要同时查看多个模块、频繁对照与归档，分栏视图与收藏分组能显著减少切换成本。</p>
+          <p><strong>效率办公方向：</strong>偏好键盘操作与批量处理，快捷检索面板与组合键更契合既有的桌面工作流。</p>
+          <p><strong>初次切换用户：</strong>从移动端迁移而来，建议先用普通宽度熟悉整体布局，再启用全屏沉浸模式。</p>
+          <p style="margin-bottom:0"><strong>多设备协同用户：</strong>在电脑与移动端之间来回切换，收藏同步能避免重复整理，建议定期检查分组命名是否仍然清晰。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">使用讨论</span>
+        <h2>关于电脑端体验的几条讨论</h2>
+        <p>这里汇总了用户在桌面使用过程中分享的经验与建议，点击按钮可展开查看全部内容。</p>
+      </div>
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索讨论内容</label>
+        <input id="siteSearch" type="search" placeholder="输入关键词筛选讨论，例如：全屏、收藏、快捷" aria-label="搜索讨论内容">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <p class="empty-tip" id="searchEmpty" hidden>没有匹配的讨论内容，换个关键词试试。</p>
+      <ul class="comment-list" id="commentList">
+        <li class="comment-item" data-keyword="全屏 沉浸 阅读 模式">
+          <strong>桌面端老用户 · 林先生</strong>
+          <p>全屏沉浸模式很适合长时间阅读，退出后能回到原来的位置，这个细节做得很实在。</p>
+        </li>
+        <li class="comment-item" data-keyword="收藏 分组 整理 同步">
+          <strong>效率办公 · 周女士</strong>
+          <p>收藏分组我按主题命名后来回切换很顺畅，电脑端和手机端状态一致，省了不少重新整理的功夫。</p>
+        </li>
+        <li class="comment-item comment-hidden" data-keyword="快捷 搜索 面板 键盘">
+          <strong>键盘党 · 陈同学</strong>
+          <p>快捷检索面板配合上下键连续跳转，确实比来回点鼠标利落，希望后续继续保留这个交互。</p>
+        </li>
+        <li class="comment-item comment-hidden" data-keyword="标签 分栏 宽屏 布局">
+          <strong>宽屏用户 · 赵先生</strong>
+          <p>宽屏下分栏并排看内容真的舒服，拖拽调节宽度后布局也能自动回收，不会留下空白区域。</p>
+        </li>
+      </ul>
+      <button class="btn btn-ghost" type="button" id="expandComments">展开全部讨论</button>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="badge-tag">常见问题</span>
+        <h2>91网页电脑版常见问题解答</h2>
+        <p>整理了电脑端访问时被问得最多的几个问题，点击标题展开查看解答。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">91网页电脑版需要下载安装客户端吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>不需要。91网页电脑版以网页形式提供，使用电脑浏览器打开入口地址即可进入，无需额外安装程序，也不会占用本地磁盘空间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么电脑端页面显示比例和手机不一样？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>电脑端按大屏比例重新排版，内容区采用流式网格布局，因此在宽屏下会并列呈现更多信息。可先确认浏览器缩放比例是否为 100%，再检查系统显示缩放设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在公共电脑上使用后需要做哪些清理？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>建议使用完毕后退出账户，并在浏览器设置中清理本次会话的缓存与记录。若使用了收藏功能，请确认已取消保存再离开，避免留下个人使用痕迹。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏状态能在多台电脑之间同步吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>在同一账户下，收藏与分组信息会在设备之间保持一致。切换设备后若显示不同步，可尝试刷新页面或重新进入入口，等待数据完成拉取。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面加载较慢时可以从哪些方面排查？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>先确认网络连接稳定，再检查浏览器是否安装了可能拦截资源的扩展程序。此外，清理浏览器缓存、关闭多余的标签页，通常也能改善加载表现。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="access">
+    <div class="wrap">
+      <div class="cta">
+        <h2>准备好在大屏上继续你的91网页电脑版体验</h2>
+        <p>收藏本页作为桌面端入口，随时回顾电脑端功能与使用指南。如在使用中遇到布局或操作问题，可通过下方入口提交反馈。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#features">回到功能导览</a>
+          <button class="btn btn-ghost" type="button" id="openModal">提交使用反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark">91</span>91网页电脑版</a>
+        <p style="margin-top:.9rem;font-size:.9rem;color:#9dabc6">专注桌面端的网页访问体验，围绕大屏排版、键盘操作与收藏整理持续优化，帮助用户在电脑上更从容地完成日常任务。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">品牌概况</a></li>
+          <li><a href="#features">电脑端功能</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">使用讨论</a></li>
+          <li><a href="#feedback">体验评分</a></li>
+          <li><a href="#access">提交反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用建议</h3>
+        <ul>
+          <li><a href="#guide">选择现代浏览器</a></li>
+          <li><a href="#guide">调整显示参数</a></li>
+          <li><a href="#faq">公共设备清理</a></li>
+          <li><a href="#faq">加载问题排查</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91网页电脑版 · 保留所有权利</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">使用反馈入口</h3>
+    <p>如果你在电脑端遇到布局异常、操作卡顿或功能建议，可以在下方记录描述并回到页面继续操作。建议附上浏览器名称、版本与窗口宽度，便于快速定位问题。</p>
+    <p style="background:#f6f8fe;border-radius:10px;padding:.8rem;font-size:.9rem">示例描述：窗口宽度 1920px，分栏视图恢复后右侧出现空白区域，刷新可复现。</p>
+    <button class="modal-close" type="button" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 功能标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var features = document.querySelectorAll('#featureGrid .feature-item');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var shown = 0;
+      features.forEach(function(item){
+        var match = (cat === 'all' || item.getAttribute('data-cat') === cat);
+        item.classList.toggle('show', match);
+        if(match) shown++;
+      });
+      emptyTip.hidden = shown !== 0;
+    });
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var cnt = likeBtn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10);
+      if(likeBtn.classList.toggle('liked')){
+        cnt.textContent = n + 1;
+        showToast('已标记为有用，感谢反馈');
+      } else {
+        cnt.textContent = n;
+        showToast('已取消标记');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏分组');
+      } else {
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+      return;
+    }
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可粘贴分享');
+        }, function(){
+          showToast('分享链接：' + url);
+        });
+      } else {
+        showToast('分享链接已生成，可手动复制地址栏');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var expandBtn = document.getElementById('expandComments');
+  expandBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('#commentList .comment-hidden');
+    hidden.forEach(function(li){ li.classList.remove('comment-hidden'); });
+    expandBtn.style.display = 'none';
+    showToast('已展开全部讨论');
+  });
+
+  /* 讨论筛选 */
+  var searchBtn = document.getElementById('searchBtn');
+  var searchInput = document.getElementById('siteSearch');
+  var searchEmpty = document.getElementById('searchEmpty');
+  function doFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var items = document.querySelectorAll('#commentList .comment-item');
+    var shown = 0;
+    items.forEach(function(li){
+      var text = (li.textContent + ' ' + (li.getAttribute('data-keyword') || '')).toLowerCase();
+      var match = kw === '' || text.indexOf(kw) !== -1;
+      li.classList.toggle('comment-hidden', !match);
+      if(match) shown++;
+    });
+    if(expandBtn.style.display === 'none'){ expandBtn.style.display = ''; }
+    searchEmpty.hidden = shown !== 0;
+    if(shown !== 0 && kw !== ''){ showToast('找到 ' + shown + ' 条相关讨论'); }
+  }
+  searchBtn.addEventListener('click', doFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doFilter(); }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
